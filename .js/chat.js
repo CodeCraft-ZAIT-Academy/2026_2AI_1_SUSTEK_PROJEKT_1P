@@ -249,20 +249,5 @@ if (chatForm) {
         await sendMessage(message);
     });
 }
- 
-// UVÍTACIA HLÁŠKA PO NAČÍTANÍ STRÁNKY
-window.addEventListener("load", () => {
-    setTimeout(() => {
-        showOwlBubble(owlMessages.welcome);
-    }, 2000);
-});
- 
-// HLÁŠKA PO KLIKNUTÍ NA KONTAKT
-document.querySelectorAll('a[href="#contact"]').forEach(link => {
-    link.addEventListener("click", () => {
-        showOwlBubble(owlMessages.contact);
-    });
-});
- 
 // POČIATOČNÝ STAV SOVIČKY
 setOwlImage("idle");

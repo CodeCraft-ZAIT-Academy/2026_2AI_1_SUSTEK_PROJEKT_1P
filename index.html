@@ -14,20 +14,23 @@
 <body>
 
 <nav class="navbar">
-    <a href="index.html" class="nav-logo">
+    <a href="#home" class="nav-logo">
         <img src="Images/Credo_Full_Logo.png" alt="Credo logo">
         <span><span class="logo-dot"></span></span>
     </a>
 
     <div class="nav-links">
-    <a href="#home">Domov</a>
-    <a href="#about">O mne</a>
-    <a href="#partners">Naši klienti</a>
-    <a href="#services">Služby</a>
-</div>
+        <a href="#home">Domov</a>
+        <a href="#about">O mne</a>
+        <a href="#partners">Naši klienti</a>
+        <a href="#services">Služby</a>
+    </div>
 
-    <a href="#contact" class="nav-cta">Kontaktovať nás <span></span></a>
+    <a href="#contact" class="nav-cta">
+        Kontaktovať nás <span></span>
+    </a>
 </nav>
+
 
 <section class="hero" id="home">
     <div class="hero-content">
@@ -71,15 +74,16 @@
     </div>
 </section>
 
+
 <section class="partners" id="partners">
 
     <div class="partners-heading">
         <span class="partners-eyebrow">NAŠA SPOLUPRÁCA</span>
         <h2>Firmy, ktoré využívajú naše služby</h2>
         <p>
-            Spolupracujeme s firmami z rôznych oblastí podnikania.
+            Spolupracujeme s firmami a organizáciami z rôznych oblastí.
             Každému klientovi poskytujeme individuálny prístup
-            a spoľahlivé účtovné služby.<br> Za každých podmienok.
+            a spoľahlivé účtovné služby.
         </p>
     </div>
 
@@ -92,7 +96,7 @@
             </div>
 
             <div class="partner-info">
-                <h3>Galea</h3>
+                <h3>GALEA SK, s.r.o.</h3>
                 <p>Nábytkové komponenty a vybavenie interiérov.</p>
 
                 <a href="https://www.galea.sk"
@@ -104,14 +108,16 @@
             </div>
         </div>
 
+
         <!-- SLOVENSKÝ ČERVENÝ KRÍŽ -->
         <div class="partner-card">
             <div class="partner-logo">
-                <img src="Images/sck.png" alt="Slovenský Červený kríž">
+                <img src="Images/sck.png"
+                     alt="Slovenský Červený kríž">
             </div>
 
             <div class="partner-info">
-                <h3>Slovenský Červený kríž</h3>
+                <h3>Slovenský Červený kríž, ÚzS Žilina</h3>
                 <p>Humanitárna organizácia zameraná na pomoc ľuďom.</p>
 
                 <a href="https://www.redcross.sk"
@@ -123,15 +129,19 @@
             </div>
         </div>
 
-        <!-- SCPP -->
+
+        <!-- SCPP STREČNO -->
         <div class="partner-card">
             <div class="partner-logo">
-                <img src="Images/SCPP.png" alt="SCPP">
+                <img src="Images/SCPP(2).png" alt="SCPP Strečno">
             </div>
 
             <div class="partner-info">
-                <h3>Súkromné centrum špeciálno-pedagogického poradenstva</h3>
-                <p>Odborná pomoc deťom a rodinám, včasná intervencia, psychologické poradenstvo a vzdelávanie odborníkov.</p>
+                <h3>Súkromné centrum poradenstva a prevencie</h3>
+                <p>
+                    Odborné poradenské služby a podpora detí,
+                    žiakov a ich rodín.
+                </p>
 
                 <a href="https://scppstrecno.sk/"
                    target="_blank"
@@ -142,21 +152,58 @@
             </div>
         </div>
 
-        <!-- CVI -->
+
+        <!-- CENTRUM VČASNEJ INTERVENCIE -->
         <div class="partner-card">
             <div class="partner-logo">
-                <img src="Images/CVI.png" alt="CVI">
+                <img src="Images/CVI.png" alt="Centrum včasnej intervencie">
             </div>
 
             <div class="partner-info">
-                <h3>Centrum včasnej intervencie</h3>
-                <p>Pomoc deťom so zdravotným znevýhodnením a ich rodinám.</p>
+                <h3>Centrum včasnej intervencie Žilina, n.o.</h3>
+                <p>
+                    Pomoc deťom so zdravotným znevýhodnením
+                    a ich rodinám.
+                </p>
 
                 <a href="https://www.cvizilina.sk/"
                    target="_blank"
+                   rel="noopener noreferrer"
                    class="partner-button">
                     Navštíviť web <span>→</span>
                 </a>
+            </div>
+        </div>
+
+
+        <!-- PORADŇA CVI -->
+        <div class="partner-card partner-card-cvi">
+
+            <div class="partner-logo">
+                <img src="Images/CVI.png"
+                     alt="Súkromné centrum poradenstva a prevencie CVI">
+            </div>
+
+            <div class="partner-info">
+
+                <span class="partner-category">
+                    PORADŇA CVI
+                </span>
+
+                <h3>Súkromné centrum poradenstva a prevencie CVI</h3>
+
+                <p>
+                    Odborné poradenstvo a podpora detí,
+                    žiakov a ich rodín v rámci Centra včasnej intervencie.
+                </p>
+
+                <a href="https://www.cvizilina.sk/sukromne-centrum-poradenstva-a-prevencie"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="partner-button">
+                    Navštíviť web <span>→</span>
+                </a>
+
             </div>
         </div>
 
@@ -165,6 +212,7 @@
 </section>
 
 
+<!-- CREDO AI ASISTENT -->
 <div class="credo-assistant">
 
     <div class="chat-window" id="chatWindow">
@@ -172,7 +220,8 @@
         <div class="chat-header">
             <div class="chat-title">
                 <span class="chat-status"></span>
-                <div style = "font-family: Trebuchet MS, sans-serif; font-size: 1.2rem; color: #fff;">
+
+                <div style="font-family: Trebuchet MS, sans-serif; font-size: 1.2rem; color: #fff;">
                     <strong>CREDO AI</strong>
                     <small>Váš digitálny pomocník</small>
                 </div>
@@ -181,7 +230,9 @@
 
         <div class="chat-messages" id="chatMessages">
             <div class="message ai-message">
-            Ahoj! Som umelá inteligencia CREDO AI a som tu aby som vám pomohla s vašimi otázkami. Ako vám môžem pomôcť dnes?
+                Ahoj! Som umelá inteligencia CREDO AI
+                a som tu, aby som vám pomohla s vašimi otázkami.
+                Ako vám môžem pomôcť dnes?
             </div>
         </div>
 
@@ -198,37 +249,47 @@
         </form>
 
     </div>
-<div class="owl-bubble" id="owlBubble"></div>
+
+    <div class="owl-bubble" id="owlBubble"></div>
+
     <button class="owl-button" id="owlButton"
             aria-label="Otvoriť AI asistenta">
-<img
-    src="test/owl_waving.svg"
-    id="owlImage"
-    alt="Sovička Credo"
->
+
+        <img
+            src="test/owl_waving.svg"
+            id="owlImage"
+            alt="Sovička Credo"
+        >
 
     </button>
 
 </div>
 
+
+<!-- KONTAKT -->
 <section class="credo-contact-section" id="contact">
+
     <div class="credo-contact">
 
         <div class="contact-heading">
             <span class="contact-eyebrow">KONTAKTUJTE NÁS</span>
+
             <h2>Poďme spolupracovať.</h2>
+
             <p>
                 Máte záujem o naše služby alebo potrebujete poradiť?
                 Vyplňte formulár a my sa vám ozveme.
             </p>
         </div>
 
-<form style="font-family: Trebuchet MS, sans-serif; font-size: 1rem; color: #333;"
-    id="contactForm"
-    action="https://formspree.io/f/xgaaldoq" 
-    method="POST"
-    class="contact-form"
->
+        <form
+            style="font-family: Trebuchet MS, sans-serif; font-size: 1rem; color: #333;"
+            id="contactForm"
+            action="https://formspree.io/f/xgaaldoq"
+            method="POST"
+            class="contact-form"
+        >
+
             <div class="form-group">
                 <label for="name">Meno a priezvisko</label>
                 <input
@@ -251,11 +312,10 @@
                 >
             </div>
 
-            
             <div class="form-group">
-                <label for="phone">Telefonné číslo</label>
+                <label for="phone">Telefónne číslo</label>
                 <input
-                    type="phone"
+                    type="tel"
                     id="phone"
                     name="phone"
                     placeholder="+421 123 456 789"
@@ -265,6 +325,7 @@
 
             <div class="form-group">
                 <label for="service">O akú službu máte záujem?</label>
+
                 <select id="service" name="Služba" required>
                     <option value="" disabled selected>Vyberte službu</option>
                     <option value="Vedenie účtovníctva">Vedenie účtovníctva</option>
@@ -277,6 +338,7 @@
 
             <div class="form-group">
                 <label for="message">Vaša správa</label>
+
                 <textarea
                     id="message"
                     name="Správa"
@@ -287,8 +349,7 @@
             </div>
 
             <button type="submit" class="contact-submit">
-                Odoslať správu
-                <span>→</span>
+                Odoslať správu <span>→</span>
             </button>
 
             <p class="contact-note">
@@ -296,10 +357,14 @@
             </p>
 
         </form>
+
     </div>
+
 </section>
 
-<script src=".js/chat.js"></script>
-<script src=".js/contact.js"></script>
+
+<script src="./.js/chat.js"></script>
+<script src="./.js/contact.js"></script>
+
 </body>
 </html>
