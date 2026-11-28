@@ -1,3 +1,4 @@
+
 backend:
   name: github
   repo: Matej885/Credo
@@ -10,4 +11,14 @@ public_folder: "/images/uploads"
 
 publish_mode: simple
 
-collections: []
+collections:
+  - name: "test"
+    label: "Test administrácie"
+    files:
+      - name: "test"
+        label: "Testovací text"
+        file: "admin/test-content.yml"
+        fields:
+          - name: "message"
+            label: "Testovacia správa"
+            widget: "string"

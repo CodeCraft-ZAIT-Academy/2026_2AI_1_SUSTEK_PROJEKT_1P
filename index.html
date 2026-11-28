@@ -5,7 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Credo</title>
-
     <link rel="icon" type="image/png" href="Images/Credo_Logo(C).png">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/chat.css">
@@ -210,7 +209,121 @@
     </div>
 
 </section>
+<section class="services" id="services">
 
+    <div class="services-heading">
+        <span class="services-eyebrow">NAŠE SLUŽBY</span>
+        <h2>Čo pre vás môžeme urobiť</h2>
+        <p>
+            Poskytujeme komplexné účtovné služby, spracovanie miezd,
+            daňové poradenstvo a individuálny prístup ku každému klientovi.
+        </p>
+    </div>
+
+    <div class="service-cards">
+
+        <!-- ÚČTOVNÍCTVO -->
+        <div class="service-card">
+            <img src="Images/accounting.svg" alt="Účtovníctvo">
+            <h3>Účtovníctvo</h3>
+            <p>
+                Vedenie účtovníctva pre firmy, živnostníkov
+                a neziskové organizácie.
+            </p>
+        </div>
+
+        <!-- MZDY A PERSONALISTIKA -->
+        <div class="service-card">
+            <img src="Images/payroll.svg" alt="Mzdy a personalistika">
+            <h3>Mzdy a personalistika</h3>
+            <p>
+                Spracovanie miezd, personalistické služby
+                a poradenstvo v oblasti pracovného práva.
+            </p>
+        </div>
+
+        <!-- DAŇOVÉ PRIZNANIA -->
+        <div class="service-card">
+            <img src="Images/tax.svg" alt="Daňové priznania">
+            <h3>Daňové priznania</h3>
+            <p>
+                Príprava a podanie daňových priznaní
+                pre fyzické a právnické osoby.
+            </p>
+        </div>
+
+        <!-- PORADENSTVO -->
+        <div class="service-card">
+            <img src="Images/advisory.svg" alt="Poradenstvo">
+            <h3>Poradenstvo</h3>
+            <p>
+                Odborné účtovné a daňové poradenstvo
+                pre optimalizáciu vašich financií.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="software" id="software">
+
+    <div class="software-heading">
+        <span class="software-eyebrow">NÁSTROJE</span>
+        <h2>Technológie, na ktoré sa spolieham</h2>
+        <p>
+            Pri vedení účtovníctva a spracovaní miezd využívam
+            osvedčené softvérové riešenia, ktoré podporujú
+            presnosť a spoľahlivosť mojej práce.
+        </p>
+    </div>
+
+    <div class="software-grid">
+
+        <div class="software-card">
+            <div class="software-logo">
+                <img src="Images/mrp_ks.png" alt="MRP">
+            </div>
+            <h3>MRP K/S</h3>
+            <span class="software-tag">ÚČTOVNÍCTVO</span>
+            <p>
+                Vedenie jednoduchého aj podvojného účtovníctva.
+            </p>
+        </div>
+
+        <div class="software-card">
+            <div class="software-logo">
+                <img src="Images/kros_omega.png" alt="OMEGA KROS">
+            </div>
+            <h3>OMEGA – KROS</h3>
+            <span class="software-tag">ÚČTOVNÍCTVO</span>
+            <p>
+                Softvérové riešenie na vedenie podvojného účtovníctva.
+            </p>
+        </div>
+
+        <div class="software-card">
+            <div class="software-logo">
+                <img src="Images/mrp_ks.png" alt="MRP">
+            </div>
+            <h3>MRP Mzdy a personalistika</h3>
+            <span class="software-tag">MZDY A PERSONALISTIKA</span>
+            <p>
+                Spracovanie miezd a vedenie personálnej agendy.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="software-note">
+        <span class="software-note-icon">i</span>
+        <p>
+            V minulosti sa pri účtovníctve neziskových organizácií
+            využíval aj program MADO. V súvislosti s prechodom na
+            <strong>eFaktúru</strong> postupne prechádzame na riešenia MRP a KROS.
+        </p>
+    </div>
+
+</section>
 
 <!-- CREDO AI ASISTENT -->
 <div class="credo-assistant">
@@ -347,7 +460,10 @@
                     required
                 ></textarea>
             </div>
-
+            <div class="cf-turnstile"
+                data-sitekey="0x4AAAAAAGW0UGlkM4R4MUhm"
+                data-action="contact">
+            </div>
             <button type="submit" class="contact-submit">
                 Odoslať správu <span>→</span>
             </button>
@@ -362,7 +478,7 @@
 
 </section>
 
-
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script src="./.js/chat.js"></script>
 <script src="./.js/contact.js"></script>
 
