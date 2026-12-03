@@ -1677,7 +1677,7 @@ body.error-page {
 
 .qualifications-stats {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     max-width: 850px;
     margin: 0 auto 65px;
     background: white;
